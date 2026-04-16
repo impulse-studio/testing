@@ -15,7 +15,7 @@ on:
 
 jobs:
     bump-and-publish:
-        runs-on: ubuntu-latest
+        runs-on: blacksmith-4vcpu-ubuntu-2404
         permissions:
             contents: write
             packages: write
